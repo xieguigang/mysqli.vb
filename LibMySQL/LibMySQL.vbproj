@@ -304,9 +304,9 @@
 
   <ItemGroup>
     <PackageReference Include="Google.Protobuf" Version="3.36.2" />
-    <PackageReference Include="MySql.Data" Version="26.7.0" />
-    <PackageReference Include="System.Configuration.ConfigurationManager" Version="10.0.12" />
-    <PackageReference Include="System.Security.Permissions" Version="10.0.12" />
+    <PackageReference Include="MySql.Data" Version="26.10.0" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="10.0.14" />
+    <PackageReference Include="System.Security.Permissions" Version="10.0.14" />
   </ItemGroup>
 
 
